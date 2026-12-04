@@ -1,5 +1,5 @@
 ﻿def book_list_view(library):
-    if len(library) == 0:
+    if not library:
         print("В библиотеке нет книг")
         return
 
